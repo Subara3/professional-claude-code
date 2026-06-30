@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# サンプル実行で生成されるもの
+日報_*.xlsx
+move_log.txt
+demo_*/
+*.bak
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
